@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>古诗词网</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: #f8f5eb;
+            font-family: "SimSun", "宋体", serif;
+            line-height: 1.8;
+        }
+        form {
+            text-align: center;
+            margin:10px 0;
+        }
+        input[type="text"]{
+            padding:6px;
+            width:240px;
+        }
+        button{
+            padding:6px 12px;
+            background:#6b4226;
+            color:white;
+            border:none;
+            border-radius:3px;
+        }
+        nav a {
+            display: inline-block;
+            margin: 8px 12px;
+            font-size:18px;
+            color:#442b18;
+            text-decoration: none;
+        }
+        nav a:hover {
+            color:#b85450;
+            text-decoration: underline;
+        }
+        #content {
+            background-color:#EEEEEE;
+            width:80%;
+            float:left;
+        }
+        #daily {
+            background-color:#ffffff;
+            width:100%;
+            float:left;
+            padding:20px;
+        }
+        #bibei {
+            background-color: rgb(255, 255, 255);
+            width: 100%;
+            float: left;
+            padding:15px;
+        }
+        #menu {
+            background-color: rgb(255, 255, 255);
+            width: 20%;
+            float: right;
+            padding:20px;
+        }
+        #menu li{
+            list-style-position: inside;
+            margin:4px 0;
+        }
+        #menu a{
+            color:#333;
+            text-decoration:none;
+        }
+        #menu a:hover{
+            color:#b85450;
+        }
+        table{
+            border-collapse: collapse;
+            width:90%;
+            margin:0 auto;
+        }
+        th,td{
+            border:1px solid #ccc;
+            padding:6px;
+        }
+        th{
+            background:#f0eade;
+        }
+        footer{
+            clear: both; 
+            text-align:center;
+            margin-top:20px;
+            padding:15px;
+        }
+        audio{
+            margin:10px 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div style="width: 100%; overflow: hidden;">
+            <img src="benner.png" style="width: 100%;height:  auto; display:  block;" alt="古风封面">
+        </div>
+    </header>
+    <form action="#" method="get">
+        <input type="text" name="search" placeholder="请输入搜索内容">
+        <button type="submit">搜索</button>
+    </form>
+    <div align="center">
+        <nav aria-label="主导航">
+            <a href="#">首页</a>
+            <a href="tangshi.html">唐诗</a> 
+            <a href="songci.html">宋词</a>
+            <a href="yuanqu.html">元曲</a>
+            <a href="mingqing.html">明清</a>
+        </nav>
+    </div>
+    <main style="text-align: center;" >
+        <div id="content">
+            <div id="daily">
+                <h1>春晓</h1>
+                <h2>孟浩然</h2>
+                <p>春眠不觉晓，<br>处处闻啼鸟。<br>夜来风雨声，<br>花落知多少。<sup>1</sup></p>
+                <h1>咏鹅</h1>
+                <h2>骆宾王<small><sup>[2]</sup></small></h2>
+                <p>鹅鹅鹅，<br>曲项向天歌。<sup>[3]</sup><br>白毛浮绿水，<br>红掌拨清波。</p>
+                <p>注释<br/>1.这首诗描写了春天的景色和<strong>鸟鸣声</strong>，表达了作者对春天的喜爱之情。</p>
+                <p>2.骆宾王是<b>唐代</b>著名诗人，与王勃，杨炯，卢照邻并称“<i><U>初唐四杰</U></i>”</p>
+                <p>3.这首诗表达了作者对鹅的喜爱之情。</p>
+            </div>
+            <div id="bibei">
+                <h3>古诗词必备20首</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>诗词名</th>
+                            <th>诗人</th>
+                            <th>朝代</th>
+                            <th>必备指数</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>将进酒</td>
+                            <td>李白</td>
+                            <td>唐代</td>
+                            <td>⭐⭐⭐⭐⭐</td>
+                        </tr>
+                        <tr>
+                            <td>悯农</td>
+                            <td>李绅</td>
+                            <td>唐</td>
+                            <td>⭐⭐</td>
+                        </tr>
+                        <tr>
+                            <td>登高</td>
+                            <td>杜甫</td>
+                            <td>唐</td>
+                            <td>⭐⭐⭐⭐⭐</td>
+                        </tr>
+                        <tr>
+                            <td>念奴娇·赤壁怀古</td>
+                            <td>苏轼</td>
+                            <td>宋</td>
+                            <td>⭐⭐⭐⭐⭐</td>
+                        </tr>
+                        <tr>
+                            <td>观沧海</td>
+                            <td>曹操</td>
+                            <td>东汉</td>
+                            <td>⭐⭐⭐⭐⭐</td>
+                        </tr>
+                        <tr>
+                            <td>天净沙·秋思</td>
+                            <td>马致远</td>
+                            <td>元</td>
+                            <td>⭐⭐⭐⭐</td>
+                        </tr>
+                        <tr>
+                            <td>次北固山下</td>
+                            <td>王湾</td>
+                            <td>唐</td>
+                            <td>⭐⭐⭐</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <div id="menu">
+            <h3>古诗词分类</h3>
+            <ul>
+                <li><a href="tangshi.html">写花</a></li>
+                <li><a href="tangshi.html">写鸟</a></li>
+                <li><a href="tangshi.html">写景</a></li>
+                <li><a href="tangshi.html">写人</a></li>
+            </ul>
+            <ul>
+                <li><a href="tangshi.html">咏志</a></li>
+                <li><a href="tangshi.html">咏物</a></li>
+                <li><a href="tangshi.html">咏史</a></li>
+                <li><a href="tangshi.html">咏怀</a></li>
+            </ul>
+            <ul>
+                <li><a href="tangshi.html">李白</a></li>
+                <li><a href="tangshi.html">杜甫</a></li>
+                <li><a href="tangshi.html">白居易</a></li>
+                <li><a href="tangshi.html">王维</a></li>
+                <li><a href="songci.html">苏轼</a></li>
+                <li><a href="songci.html">辛弃疾</a></li>
+                <li><a href="songci.html">陆游</a></li>
+                <li><a href="songci.html">李清照</a></li>
+            </ul>
+            <ol type="1" reversed>
+                <li>先秦</li>
+                <li>两汉</li>
+                <li>魏晋</li>
+                <li>南北朝</li>
+                <li><a href="tangshi.html">隋唐</a></li>
+                <li>五代</li>
+                <li><a href="songci.html">宋</a></li>
+                <li><a href="yuanqu.html">元</a></li>
+                <li><a href="mingqing.html">明</a></li>
+                <li><a href="mingqing.html">清</a></li>
+            </ol>
+        </div>
+    </main>
+    <footer>
+        <hr style="text-align: center;" >
+        <b><a href="https://www.guoxuemeng.com/gushici/957140.html">友情链接</a></b>
+        <br>联系电话111*****888
+    </footer>
+</body>
+</html>
